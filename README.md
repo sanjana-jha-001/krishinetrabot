@@ -1,8 +1,11 @@
 # 🤖 Krishi Netra Bot
 
-A CLI-based AI agricultural assistant built with **Google Gemini (`gemini-2.5-flash`)** to answer farming questions concisely — covering farm practices, government schemes, and crop diseases.
+![SIH 2025](https://img.shields.io/badge/SIH_2025-National_Winner-FF6F00?style=flat-square)
+![Status](https://img.shields.io/badge/Deployment-Not_Deployed-lightgrey?style=flat-square)
+![Gemini](https://img.shields.io/badge/Google-Gemini_2.5_Flash-4285F4?style=flat-square&logo=google&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat-square&logo=python&logoColor=white)
 
-> Part of the **Krishi Neta AgriTech AI Platform**.
+A CLI-based AI agricultural assistant built with **Google Gemini (`gemini-2.5-flash`)** to answer farming questions concisely — covering farm practices, government schemes, and crop diseases. Part of **Krishi Netra** (*National Winner, SIH 2025*).
 
 ## Features
 - Interactive multi-turn terminal chat powered by `google-genai`.
@@ -23,11 +26,12 @@ A CLI-based AI agricultural assistant built with **Google Gemini (`gemini-2.5-fl
    python main.py
    ```
 
-## Related Repositories
+## Krishi Netra Ecosystem
 | Component | Repo | Description |
 |---|---|---|
 | 🌿 Crop Disease Detector | [disease](https://github.com/sanjana-jha-001/disease) | CNN-based leaf disease classification |
 | 📊 Quality Predictor | [quality_prediction](https://github.com/sanjana-jha-001/quality_prediction) | ML-based produce quality grade prediction |
+| 🌾 Price Predictor | [flask-apo-deploy](https://github.com/sanjana-jha-001/flask-apo-deploy) | Agricultural commodity price prediction API |
 
 ## Deployment Status
 **Not deployed** (command-line prototype).
